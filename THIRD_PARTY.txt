@@ -1,0 +1,13 @@
+﻿MINT uses these third-party parts.
+
+NVIDIA CUDA Runtime (cudart64_12.dll)
+  (c) NVIDIA Corporation. Distributed under the NVIDIA CUDA Toolkit End User License Agreement (redistributable software).
+
+NVIDIA Optical Flow SDK (interface headers only; the code itself is in the NVIDIA display driver)
+  (c) NVIDIA Corporation. Used under the NVIDIA Optical Flow SDK license.
+
+Microsoft Visual C++ Runtime (msvcp140.dll, vcruntime140.dll, vcruntime140_1.dll)
+  (c) Microsoft Corporation. Distributed under the Microsoft Visual Studio license terms (distributable code).
+
+Vulkan-Headers (interface headers only)
+  (c) The Khronos Group Inc. Apache License 2.0 or MIT.

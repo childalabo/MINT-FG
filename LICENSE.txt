@@ -1,0 +1,13 @@
+﻿MINT アルファ版 使用条件（下書き）
+
+1. 個人で、無料で使えます。
+2. 再配布、改造、解析、販売はできません。
+3. アルファ版です。動作の保証はありません。使ったことで起きた損害（ゲームのアカウント停止、データの消失を含む）に、作者は責任を負いません。
+4. 一緒に入っている他社の部品には、それぞれの使用条件があります（THIRD_PARTY.txt）。
+
+MINT alpha terms of use (draft)
+
+1. Free for personal use.
+2. No redistribution, modification, reverse engineering or sale.
+3. This is an alpha version, provided as is, without any warranty. The author is not liable for any damage from its use, including game account bans and loss of data.
+4. The third-party parts that come with it have their own terms (THIRD_PARTY.txt).
